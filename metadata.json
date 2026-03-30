@@ -1,0 +1,7 @@
+{
+  "name": "FruitEye",
+  "description": "Mobile deployment of custom CNN trained on sriramr/fruits-fresh-and-rotten-for-classification dataset.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

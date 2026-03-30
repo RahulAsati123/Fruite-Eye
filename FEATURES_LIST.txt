@@ -1,0 +1,128 @@
+================================================================================
+                    FRUIT QUALITY DETECTION FEATURES
+                          15 Technical Features
+================================================================================
+
+CORE FEATURES (Always Analyzed):
+---------------------------------
+1. surface_texture_analysis
+   - Analyzes the smoothness/roughness of fruit skin
+   - Detects granular patterns, wrinkles, or surface irregularities
+   - Key indicator of freshness and handling quality
+
+2. color_uniformity_index
+   - Measures consistent coloring across the fruit surface
+   - Identifies uneven ripening or discoloration zones
+   - Critical for visual appeal and quality grading
+
+
+DECAY & DEFECT DETECTION:
+--------------------------
+3. browning_detection
+   - Identifies brown spots, oxidation, or enzymatic browning
+   - Early indicator of decay or over-ripeness
+   - Used to predict shelf life
+
+4. skin_integrity_check
+   - Detects cuts, bruises, punctures, or breaks in the skin
+   - Identifies mechanical damage from handling/transport
+   - Prevents contamination and spoilage
+
+5. spot_pattern_recognition
+   - Identifies spots, blemishes, mold patterns, or lesions
+   - Distinguishes between natural markings and defects
+   - Critical for disease detection
+
+
+PHYSICAL QUALITY INDICATORS:
+-----------------------------
+6. moisture_content_estimate
+   - Estimates hydration level from visual surface cues
+   - Detects dehydration, shriveling, or water loss
+   - Indicates storage conditions and freshness
+
+7. firmness_visual_cue
+   - Assesses firmness based on surface appearance and light reflection
+   - Detects soft spots or structural weakness
+   - Predicts texture quality
+
+8. shape_deformation_metric
+   - Detects dents, wrinkles, sagging, or shape irregularities
+   - Measures deviation from ideal fruit geometry
+   - Indicates internal quality issues
+
+
+FRESHNESS & RIPENESS INDICATORS:
+---------------------------------
+9. glossiness_reflection
+   - Measures surface shine and light reflection intensity
+   - Fresh fruits have higher glossiness; decreases with age
+   - Visual appeal and freshness indicator
+
+10. stem_condition_assessment
+    - Evaluates the state of the stem, crown, or calyx
+    - Fresh stems are green; brown/dry stems indicate aging
+    - Important for berries, apples, and citrus fruits
+
+11. edge_sharpness_score
+    - Analyzes edge definition and boundary clarity
+    - Sharp edges indicate freshness; blurry edges suggest decay
+    - Degrades as cellular structure breaks down
+
+
+ADVANCED ANALYSIS:
+------------------
+12. shadow_depth_analysis
+    - Evaluates depth perception and surface irregularities
+    - Detects sunken areas or raised defects
+    - 3D quality assessment from 2D images
+
+13. ripeness_gradient_map
+    - Analyzes color transition patterns across the fruit
+    - Maps ripening progression zones
+    - Predicts optimal consumption timing
+
+14. surface_lesion_density
+    - Measures concentration and distribution of surface defects
+    - Calculates defect-to-surface-area ratio
+    - Quality grading metric
+
+15. curvature_consistency
+    - Evaluates geometric regularity and symmetry
+    - Detects abnormal growth patterns
+    - Aesthetic and structural quality indicator
+
+
+================================================================================
+FEATURE SELECTION STRATEGY:
+================================================================================
+
+FRESH FRUIT (Freshness ≥ 75%):
+- Prioritize: glossiness_reflection, edge_sharpness_score, firmness_visual_cue
+- Show: Quality and aesthetic features
+- Display: 10-12 features total
+
+AGING FRUIT (Freshness 50-74%):
+- Prioritize: browning_detection, stem_condition_assessment, shape_deformation_metric
+- Show: Mixed quality and decay indicators
+- Display: 10-12 features total
+
+ROTTEN FRUIT (Freshness < 50%):
+- Prioritize: browning_detection, spot_pattern_recognition, moisture_content_estimate
+- Show: Decay and defect features
+- Display: 10-12 features total
+
+
+================================================================================
+TECHNICAL NOTES:
+================================================================================
+
+- All features are extracted using computer vision and deep learning
+- Features are based on the MobileNetV2 CNN architecture
+- Training dataset: Kaggle "Fruits Fresh and Rotten Classification"
+- Feature extraction happens in real-time during image analysis
+- Confidence scores range from 70-80% for realistic results
+
+================================================================================
+                              END OF DOCUMENT
+================================================================================
